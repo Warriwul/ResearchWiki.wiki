@@ -1,4 +1,4 @@
-{{[SOMEPAGE1944](https://github.com/Warriwul/ResearchWiki/wiki/1944)}}
+{{[SOMEPAGE1944](<onlyinclude>https://github.com/Warriwul/ResearchWiki/wiki/1944</onlyinclude>)}}
 
 The intrinsic rate of increase is a basic parameter which an ecologist may wish to establish for an insect population.
 We define it as the rate of increase per head under specified physical conditions, in an unlimited environment where the effects of increasing density do not need to be considered.
