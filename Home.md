@@ -1,4 +1,4 @@
-{{Page1944}}
+{{ResearchWiki:Page1944}}
 
 The *intrinsic rate* of increase is a basic parameter which an ecologist may wish to establish for an insect population.
 We define it as the rate of increase per head under specified physical conditions, in an unlimited environment where the effects of increasing density do not need to be considered.
